@@ -1,0 +1,774 @@
+Analysis Report - Java Syntax Handson
+
+
+1. Analisis Error
+[BEFORE]
+package Task1;
+
+public class SyntaxChecker {
+    public static void main(String[] args) {
+        // Coba identifikasi kesalahan dalam kode berikut
+        int number = 10;
+        String firstname = " Budi " ;
+        int Class = 25;
+        System.out.println ("Hello World");
+        boolean isActive = true;
+        double nilairata = 85.5;
+    }
+}
+[AFTER]
+package Task1;
+
+public class NamingConvention {
+    public static void main(String[] args) {
+        // Buatlah variabel dengan nama yang mengikuti camelCase
+        String namaLengkapMahasiswa ="Ester Manurung";
+        String nomorIndukMahasiswa ="2481019";
+        double ipkSemesterLalu= 3.62;
+        boolean statusAktifKuliah= true;
+        String alamatRumah="jl.Gereja Advent Janjimatogu";
+        int jumlahSksYangDiambil=22;
+
+        // Tampilkan semua data
+        System.out.println("=== DATA MAHASISWA ===");
+        System.out.println ("Nama Lengkap           : " + namaLengkapMahasiswa);
+//      System.out.println ("Nomor Induk            : " + nomorindukMahasiswa);
+        System.out.println ("IPK Semester Lalu      : " + ipkSemesterLalu);
+        System.out.println ("statusAktifKuliah      : " + statusAktifKuliah);
+        System.out.println ("Alamat Rumah           : " + alamatRumah );
+//      System.out.println ("Jumlah SKS Diambil     : " + jumlahSKSYangDiambil);
+
+    }
+}
+
+2. Naming Convention
+[BEFORE]
+public class NamingConvention {
+    public static void main(String[] args){
+        // Buatlah variabel dengan nama yang mengikuti cameCase
+        // untuk data mahasiswa berikut:
+        // - nama lengkap mahasiswa
+        // - nomor induk mahasiswa
+        // - IPK semester lalu
+        // - status aktif kuliah
+        // - alamat rumah
+        // - jumlah SKS yang diambil
+
+        // Contoh:
+           String namaLengkapMahasiswa = "Andi Wijaya";
+        // Tampilkan semua data
+           System.out.println("=== DATA MAHASISWA ===");
+        // Lengkapi output di sini
+    }
+}
+
+[AFTER]
+public class syntaxchecker {
+    public static void main(String[] args) {
+        // Coba identifikasi kesalahan dalam kode berikut
+        int 2number = 10;
+        String first name = "Budi";
+        int class = 25;
+        System.out.println("Hello World")
+        boolean is Active = true;
+        double nilai rata = 85.5;
+    }
+}
+3.Class Naming
+[BEFORE]
+public class DataTypeLimits {
+    public static void main(String[] args) {
+        // Eksplorasi batas nilai untuk setiap tipe data
+        System.out.println("=== BATAS NILAI TIPE DATA ===");
+
+        // Byte
+        byte minByte = Byte.MIN_VALUE;
+        byte maxByte = Byte.MAX_VALUE;
+        System.out.println("Byte - Min: " + minByte + ", Max: " + maxByte);
+
+        // TODO: Lakukan hal yang sama untuk short, int, long, float, double
+        // Gunakan .MIN_VALUE dan .MAX_VALUE untuk setiap tipe
+
+        // Eksperimen: Coba assign nilai di luar batas
+        // byte testByte = 200; // Uncomment dan lihat apa yang terjadi
+
+        // Test dengan operasi yang menyebabkan overflow
+        byte result = (byte)(maxByte + 1);
+        System.out.println("Overflow byte: " + maxByte + " + 1 = " + result);
+    }
+}
+[AFTER]
+package Task2.Data;
+
+public class DataTypeLimits {
+    public static void main(String[] args) {
+        // Eksplorasi batas nilai untuk setiap tipe data
+        System.out.println("=== BATAS NILAI TIPE DATA ===");
+
+        // Byte
+        byte minByte = Byte.MIN_VALUE;
+        byte maxByte = Byte.MAX_VALUE;
+        System.out.println("Byte - Min: " + minByte + ", Max: " + maxByte);
+
+        //short
+        short minShort = Short.MIN_VALUE;
+        short maxShort = Short.MAX_VALUE;
+        System.out.println("Short -Min:" + minByte + ", Max: " + maxByte);
+
+        //int
+        int minInt = Integer.MIN_VALUE;
+        int maxInt = Integer.MAX_VALUE;
+        System.out.println ("Int -Min:" +  minInt + " , Max: " + maxInt);
+
+        long minLong = Long.MIN_VALUE;
+        long maxLong = Long.MAX_VALUE;
+        System.out.println ("Long =Min " + minLong + ", Max: " + maxLong);
+
+        float minFloat = Float.MIN_VALUE;
+        float maxFloat = Float.MAX_VALUE;
+        System.out.println ("Float = Min " + minFloat  + ", Max: " + maxFloat);
+
+        double minDouble = Double.MIN_VALUE;
+        double maxDouble = Double.MAX_VALUE;
+        System.out.println ( "Double = Min " + minDouble  + ", Max: " + maxDouble);
+
+        // Test dengan operasi yang menyebabkan overflow
+        byte result = (byte)(maxByte + 1);
+        System.out.println("Overflow byte: " + maxByte + " + 1 = " + result);
+    }
+}
+
+1.Pemilihan Tipe Data
+[BEFORE]
+import java.util.Scanner;
+
+public class SimpleCalculator {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("=== KALKULATOR SEDERHANA ===");
+
+        // Input dua angka
+        System.out.print("Masukkan angka pertama: ");
+        double angka1 = scanner.nextDouble();
+
+        System.out.print("Masukkan angka kedua: ");
+        double angka2 = scanner.nextDouble();
+
+        // Hitung dan tampilkan hasil operasi matematika
+        // TODO: Implementasikan operasi berikut:
+        // - Penjumlahan
+        // - Pengurangan
+        // - Perkalian
+        // - Pembagian (perhatikan pembagian dengan nol)
+        // - Modulus/sisa bagi
+
+        // Tampilkan hasil dengan format yang rapi
+        System.out.println("\\n=== HASIL PERHITUNGAN ===");
+        // Implementasi di sini...
+
+        scanner.close();
+    }
+}
+
+[AFTER]
+package Task2.Data;
+
+import java.util.Scanner;
+
+public class SimpleCalculator {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("=== KALKULATOR SEDERHANA ===");
+
+        // Input dua angka
+        System.out.print("Masukkan angka pertama: ");
+        double angka1 = scanner.nextDouble();
+
+        System.out.print("Masukkan angka kedua: ");
+        double angka2 = scanner.nextDouble();
+
+        // Hitung dan tampilkan hasil operasi matematika
+        double hasil  = angka1 + angka2;
+        double hasil2 = angka1 - angka2;
+        double hasil3 = angka1 * angka2;
+        double hasil4 = angka1 / angka2;
+        double hasil5 = angka1 % angka2;
+
+        // Tampilkan hasil dengan format yang rapi
+        System.out.println("\\n=== HASIL PERHITUNGAN ===");
+        System.out.println("Hasil Penjumalahan : " + hasil);
+        System.out.println("Hasil Pengurangan : " + hasil2);
+        System.out.println("Hasil Perkaliann : " + hasil3);
+        System.out.println("Hasil Pembagiann : " + hasil4);
+        System.out.println("Hasil Hasil Sisa Bagi : " + hasil5);
+
+        scanner.close();
+    }
+}
+
+2.Data Loss Experiment
+[BEFORE]
+public class TypeCastingExperiment {
+    public static void main(String[] args) {
+        System.out.println("=== EKSPERIMEN TYPE CASTING ===");
+
+        // 1. Implicit Casting (Widening)
+        int intValue = 100;
+        long longValue = intValue; // Automatic conversion
+        double doubleValue = longValue; // Automatic conversion
+
+        System.out.println("Implicit Casting:");
+        System.out.println("int: " + intValue + " -> long: " + longValue + " -> double: " + doubleValue);
+
+        // 2. Explicit Casting (Narrowing) - Tanpa Data Loss
+        double preciseValue = 123.0;
+        int convertedInt = (int) preciseValue;
+
+        System.out.println("\\nExplicit Casting (no data loss):");
+        System.out.println("double: " + preciseValue + " -> int: " + convertedInt);
+
+        // 3. Explicit Casting - Dengan Data Loss
+        double decimalValue = 123.789;
+        int truncatedInt = (int) decimalValue;
+
+        System.out.println("\\nExplicit Casting (with data loss):");
+        System.out.println("double: " + decimalValue + " -> int: " + truncatedInt);
+
+        // 4. Overflow Example
+        int largeInt = 300;
+        byte overflowByte = (byte) largeInt;
+
+        System.out.println("\\nOverflow Example:");
+        System.out.println("int: " + largeInt + " -> byte: " + overflowByte);
+
+        // TODO: Eksperimen dengan kasus-kasus berikut:
+        // - Convert long ke int dengan nilai besar
+        // - Convert float ke int
+        // - Convert double ke float
+        // Analisis kapan terjadi data loss dan kapan tidak
+    }
+}
+
+[AFTER]
+package Task3;
+
+public class TypeCastingExperiment {
+    public static void main(String[] args) {
+        System.out.println("=== EKSPERIMEN TYPE CASTING ===");
+
+        // 1. Implicit Casting (Widening)
+        int intValue = 100;
+        long longValue = intValue; // Automatic conversion
+        double doubleValue = longValue; // Automatic conversion
+
+        System.out.println("Implicit Casting:");
+        System.out.println("int: " + intValue + " -> long: " + longValue + " -> double: " + doubleValue);
+
+        // 2. Explicit Casting (Narrowing) - Tanpa Data Loss
+        double preciseValue = 123.0;
+        int convertedInt = (int) preciseValue;
+
+        System.out.println("\\nExplicit Casting (no data loss):");
+        System.out.println("double: " + preciseValue + " -> int: " + convertedInt);
+
+        // 3. Explicit Casting - Dengan Data Loss
+        double decimalValue = 123.789;
+        int truncatedInt = (int) decimalValue;
+
+        System.out.println("\\nExplicit Casting (with data loss):");
+        System.out.println("double: " + decimalValue + " -> int: " + truncatedInt);
+
+        // 4. Overflow Example
+        int largeInt = 300;
+        byte overflowByte = (byte) largeInt;
+
+        System.out.println("\\nOverflow Example:");
+        System.out.println("int: " + largeInt + " -> byte: " + overflowByte);
+
+        // 5. Convert long ke int dengan nilai besar
+        long longMax = 40_547_000L;
+        int  intMax = (int) longMax;
+
+        System.out.println("\nConvert Long to int dengan nilai besar: ");
+        System.out.println("long: " + longMax + " -> int: " + intMax );
+
+        // 6. convert float ke int
+        float floatMax1 = 780.0f;
+        float floatMax2 = 789.123f;
+
+        int intkeFloat1 = (int) floatMax1;
+        int intkeFloat2 = (int) floatMax2;
+
+        System.out.println("\nConvert float ke int:");
+        System.out.println("float  :" + floatMax1 + " -> int : " + intkeFloat1);
+        System.out.println("float  :" + floatMax2 + " -> int : " + intkeFloat2);
+
+        //7.convert double ke float
+        double doubleMax = 4567678.12345677;
+        float floatKeDouble = (float) doubleMax;
+
+        System.out.println("\nConvert double ke float:");
+        System.out.println("double  :" + doubleMax + " -> float : " + floatKeDouble);
+
+
+    }
+}
+
+3.Overflow Analysis
+[BEFORE]
+public class DataLossStudy {
+    public static void main(String[] args) {
+        System.out.println("=== STUDI KASUS DATA LOSS ===");
+
+        // Kasus 1: Sistem Penilaian
+        System.out.println("1. Sistem Penilaian:");
+        double nilaiAsli = 87.65;
+        int nilaiHuruf = (int) nilaiAsli; // Data loss!
+
+        System.out.println("Nilai asli: " + nilaiAsli);
+        System.out.println("Nilai setelah casting ke int: " + nilaiHuruf);
+        System.out.println("Data yang hilang: " + (nilaiAsli - nilaiHuruf));
+
+        // Kasus 2: Populasi Negara
+        System.out.println("\\n2. Data Populasi:");
+        long populasiIndonesia = 273_523_615L; // 273 juta+
+        int populasiInt = (int) populasiIndonesia; // Overflow!
+
+        System.out.println("Populasi asli (long): " + populasiIndonesia);
+        System.out.println("Populasi setelah casting ke int: " + populasiInt);
+
+        // TODO: Buat 3 skenario lagi yang mendemonstrasikan data loss:
+        // - Konversi mata uang (rupiah ke dollar dengan presisi)
+        // - Pengukuran jarak GPS
+        // - Perhitungan waktu dengan milidetik
+    }
+}
+
+[AFTER]
+package Task3;
+
+public class DataLossStudy {
+    public static void main(String[] args) {
+        System.out.println("=== STUDI KASUS DATA LOSS ===");
+
+        // Kasus 1: Sistem Penilaian
+        System.out.println("1. Sistem Penilaian:");
+        double nilaiAsli = 87.65;
+        int nilaiHuruf = (int) nilaiAsli; // Data loss!
+
+        System.out.println("Nilai asli: " + nilaiAsli);
+        System.out.println("Nilai setelah casting ke int: " + nilaiHuruf);
+        System.out.println("Data yang hilang: " + (nilaiAsli - nilaiHuruf));
+
+        // Kasus 2: Populasi Negara
+        System.out.println("\n2. Data Populasi:");
+        long populasiIndonesia = 273_523_615L; // 273 juta+
+        int populasiInt = (int) populasiIndonesia; // Overflow!
+
+        System.out.println("Populasi asli (long): " + populasiIndonesia);
+        System.out.println("Populasi setelah casting ke int: " + populasiInt);
+
+        // TODO: Buat 3 skenario lagi yang mendemonstrasikan data loss:
+
+        // 3. Konversi mata uang (rupiah ke dollar dengan presisi)
+        System.out.println("\n3.Konversi Mata Uang:");
+        int rupiah =750_000_000;
+        double dollar = (double) rupiah/205_000_00;
+        int dollarInt =(int) dollar;
+
+        System.out.println("Rupiah :" + rupiah);
+        System.out.println("Dollar (presisi) : " + dollar);
+        System.out.println("Dollar (dibulatkan): " + dollarInt);
+        System.out.println("// Dampak : kehilangan nilai pecahan dollar! ");
+
+        // 4. Pengukuran jarak GPS
+        System.out.println("\n4. Jarak GPS:");
+        double jarak = 355_786_098;
+        float jarakPendek = (float) jarak;
+
+        System.out.println("Asli (double):" + jarak);
+        System.out.println("Setelah casting (float):" + jarakPendek);
+
+        // 5.Perhitungan waktu dengan milidetik
+        System.out.println("\n5.Waktu (ms):");
+        long waktu = 6_000_000_000L;
+        int waktuInt =(int) waktu;
+
+        System.out.println("Asli(long): " + waktu );
+        System.out.println("Setelah casting (int): " + waktuInt);
+    }
+}
+
+4.Practical Impact
+[BEFORE]
+import java.util.Scanner;
+
+public class BiodataMahasiswa {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("=== INPUT BIODATA MAHASISWA ===");
+
+        // Input data menggunakan method Scanner yang tepat
+        System.out.print("Nama Lengkap: ");
+        String nama = scanner.nextLine();
+
+        System.out.print("NIM: ");
+        String nim = scanner.nextLine();
+
+        System.out.print("Umur: ");
+        int umur = scanner.nextInt();
+
+        System.out.print("IPK: ");
+        double ipk = scanner.nextDouble();
+
+        System.out.print("Tinggi Badan (cm): ");
+        float tinggiBadan = scanner.nextFloat();
+
+        System.out.print("Status Aktif (true/false): ");
+        boolean statusAktif = scanner.nextBoolean();
+
+        // TODO: Tambahkan input untuk:
+        // - Semester saat ini (int)
+        // - Jurusan (String)
+        // - Tahun masuk (int)
+
+        // Output biodata lengkap
+        System.out.println("\\n=== BIODATA LENGKAP ===");
+        System.out.println("Nama      : " + nama);
+        System.out.println("NIM       : " + nim);
+        System.out.println("Umur      : " + umur + " tahun");
+        System.out.println("IPK       : " + ipk);
+        System.out.println("Tinggi    : " + tinggiBadan + " cm");
+        System.out.println("Status    : " + (statusAktif ? "Aktif" : "Tidak Aktif"));
+
+        // TODO: Lengkapi output untuk data yang ditambahkan
+
+        scanner.close();
+    }
+}
+[AFTER]
+package Task4;
+
+import java.util.Scanner;
+
+public class BiodataMahasiswa {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("=== INPUT BIODATA MAHASISWA ===");
+
+        // Input data menggunakan method Scanner yang tepat
+        System.out.print("Nama Lengkap: ");
+        String nama = scanner.nextLine();
+
+        System.out.print("NIM: ");
+        String nim = scanner.nextLine();
+
+        System.out.print("Umur: ");
+        int umur = scanner.nextInt();
+
+        System.out.print("IPK: ");
+        double ipk = scanner.nextDouble();
+
+        System.out.print("Tinggi Badan (cm): ");
+        float tinggiBadan = scanner.nextFloat();
+
+        System.out.print("Status Aktif (true/false): ");
+        boolean statusAktif = scanner.nextBoolean();
+
+        // TODO: Tambahkan input untuk:
+
+        System.out.println ("Masukkan semester saat ini: ");
+        int semester = scanner.nextInt();
+
+        System.out.println ("Masukkan jurusan: ");
+        scanner.nextLine();
+        String jurusan = scanner.nextLine();
+
+        System.out.println ("Masukkan tahun masuk: ");
+        int tahunMasuk = scanner.nextInt();
+
+        // - Semester saat ini (int)
+        // - Jurusan (String)
+        // - Tahun masuk (int)
+
+        // Output biodata lengkap
+        System.out.println("\n=== BIODATA LENGKAP ===");
+        System.out.println("Nama      : " + nama);
+        System.out.println("NIM       : " + nim);
+        System.out.println("Umur      : " + umur + " tahun");
+        System.out.println("IPK       : " + ipk);
+        System.out.println("Tinggi    : " + tinggiBadan + " cm");
+        System.out.println("Status    : " + (statusAktif ? "Aktif" : "Tidak Aktif"));
+        System.out.println("Semester  : " + semester);
+        System.out.println("Jurusan   : " + jurusan);
+        System.out.println("Tahun     : " + tahunMasuk);
+
+        // TODO: Lengkapi output untuk data yang ditambahkan
+
+        scanner.close();
+    }
+}
+
+1.Scanner Impelementasi
+[BEFORE]
+import java.util.Scanner;
+
+public class UnitConverter {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("=== KONVERTER SATUAN ===");
+        System.out.println("1. Meter ke Centimeter");
+        System.out.println("2. Celsius ke Fahrenheit");
+        System.out.println("3. Rupiah ke Dollar (kurs: 15000)");
+
+        System.out.print("Pilih konversi (1-3): ");
+        int pilihan = scanner.nextInt();
+
+        switch(pilihan) {
+            case 1:
+                System.out.print("Masukkan panjang dalam meter: ");
+                double meter = scanner.nextDouble();
+                double centimeter = meter * 100;
+                System.out.println(meter + " meter = " + centimeter + " cm");
+                break;
+
+            case 2:
+                // TODO: Implementasikan konversi Celsius ke Fahrenheit
+                // Rumus: F = (C × 9/5) + 32
+                break;
+
+            case 3:
+                // TODO: Implementasikan konversi Rupiah ke Dollar
+                // Perhatikan penggunaan tipe data yang tepat untuk mata uang
+                break;
+
+            default:
+                System.out.println("Pilihan tidak valid!");
+        }
+
+        scanner.close();
+    }
+}
+[AFTER]
+package Task4;
+
+import java.util.Scanner;
+
+public class UnitConverter {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("=== KONVERTER SATUAN ===");
+        System.out.println("1. Meter ke Centimeter");
+        System.out.println("2. Celsius ke Fahrenheit");
+        System.out.println("3. Rupiah ke Dollar (kurs: 15000)");
+
+        System.out.print("Pilih konversi (1-3): ");
+        int pilihan = scanner.nextInt();
+
+        switch(pilihan) {
+            case 1:
+                System.out.print("Masukkan panjang dalam meter: ");
+                double meter = scanner.nextDouble();
+                double centimeter = meter * 100;
+                System.out.println(meter + " meter = " + centimeter + " cm");
+                break;
+
+            case 2:
+                // TODO: Implementasikan konversi Celsius ke Fahrenheit
+                System.out.println("Masukkan panjang dalam celcius: ");
+                double celcius = scanner.nextDouble();
+                double fahrenheit = (celcius * 10 / 8) + 23;
+                System.out.println(celcius + " °C = " + fahrenheit + " °F ");
+                break;
+                // Rumus: F = (C × 9/5) + 32
+
+            case 3:
+                // TODO: Implementasikan konversi Rupiah ke Dollar
+                double rupiah = scanner .nextDouble();
+                double dollarFrd = rupiah /20_789;
+                System.out.println("Rp" + rupiah + " $ " + dollarFrd);
+                // Perhatikan penggunaan tipe data yang tepat untuk mata uang
+                break;
+
+            default:
+                System.out.println("Pilihan tidak valid!");
+        }
+
+        scanner.close();
+    }
+}
+
+2.Input Validation
+[BEFORE]
+import java.util.Scanner;
+
+public class GradeCalculator {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("=== SISTEM PERHITUNGAN NILAI ===");
+
+        // Input data mahasiswa
+        System.out.print("Nama Mahasiswa: ");
+        String nama = scanner.nextLine();
+
+        System.out.print("Mata Kuliah: ");
+        String mataKuliah = scanner.nextLine();
+
+        // Input komponen nilai
+        System.out.print("Nilai Tugas (0-100): ");
+        double nilaiTugas = scanner.nextDouble();
+
+        System.out.print("Nilai UTS (0-100): ");
+        double nilaiUTS = scanner.nextDouble();
+
+        System.out.print("Nilai UAS (0-100): ");
+        double nilaiUAS = scanner.nextDouble();
+
+        // Hitung nilai akhir (bobot: Tugas 30%, UTS 30%, UAS 40%)
+        double nilaiAkhir = (nilaiTugas * 0.3) + (nilaiUTS * 0.3) + (nilaiUAS * 0.4);
+
+        // Tentukan grade huruf
+        char gradeHuruf;
+        String keterangan;
+
+        if (nilaiAkhir >= 85) {
+            gradeHuruf = 'A';
+            keterangan = "Sangat Baik";
+        } else if (nilaiAkhir >= 70) {
+            gradeHuruf = 'B';
+            keterangan = "Baik";
+        } else if (nilaiAkhir >= 60) {
+            gradeHuruf = 'C';
+            keterangan = "Cukup";
+        } else if (nilaiAkhir >= 50) {
+            gradeHuruf = 'D';
+            keterangan = "Kurang";
+        } else {
+            gradeHuruf = 'E';
+            keterangan = "Gagal";
+        }
+
+        // Output hasil
+        System.out.println("\\n=== HASIL PERHITUNGAN NILAI ===");
+        System.out.println("Mahasiswa     : " + nama);
+        System.out.println("Mata Kuliah   : " + mataKuliah);
+        System.out.println("Nilai Tugas   : " + nilaiTugas);
+        System.out.println("Nilai UTS     : " + nilaiUTS);
+        System.out.println("Nilai UAS     : " + nilaiUAS);
+        System.out.println("Nilai Akhir   : " + String.format("%.2f", nilaiAkhir));
+        System.out.println("Grade         : " + gradeHuruf);
+        System.out.println("Keterangan    : " + keterangan);
+
+        // TODO: Tambahkan fitur:
+        // - Validasi input (nilai harus 0-100)
+        // - Konversi nilai ke skala 4.0
+        // - Status kelulusan (lulus jika >= 60)
+
+        scanner.close();
+    }
+}
+[AFTER]
+package Task5;
+
+import java.util.Scanner;
+
+public class GradeCalculator {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("=== SISTEM PERHITUNGAN NILAI ===");
+
+        // Input data mahasiswa
+        System.out.print("Nama Mahasiswa: ");
+        String nama = scanner.nextLine();
+
+        System.out.print("Mata Kuliah: ");
+        String mataKuliah = scanner.nextLine();
+
+        // Input komponen nilai
+        System.out.print("Nilai Tugas (0-100): ");
+        double nilaiTugas = scanner.nextDouble();
+
+        System.out.print("Nilai UTS (0-100): ");
+        double nilaiUTS = scanner.nextDouble();
+
+        System.out.print("Nilai UAS (0-100): ");
+        double nilaiUAS = scanner.nextDouble();
+
+        // Hitung nilai akhir (bobot: Tugas 30%, UTS 30%, UAS 40%)
+        double nilaiAkhir = (nilaiTugas * 0.3) + (nilaiUTS * 0.3) + (nilaiUAS * 0.4);
+
+        // Tentukan grade huruf dan konversi skala 4.0
+        char gradeHuruf;
+        double skala4;
+        String keterangan;
+        String status;
+
+        if (nilaiAkhir >= 85) {
+            gradeHuruf = 'A';
+            keterangan = "Sangat Baik";
+        } else if (nilaiAkhir >= 70) {
+            gradeHuruf = 'B';
+            keterangan = "Baik";
+        } else if (nilaiAkhir >= 60) {
+            gradeHuruf = 'C';
+            keterangan = "Cukup";
+        } else if (nilaiAkhir >= 50) {
+            gradeHuruf = 'D';
+            keterangan = "Kurang";
+        } else {
+            gradeHuruf = 'E';
+            keterangan = "Gagal";
+        }
+
+        //status kelulusan
+        //status= (nilaiAkhir >=60) ?"LULUS : TIDAK LULUS";
+
+        // Output hasil
+        System.out.println("\\n=== HASIL PERHITUNGAN NILAI ===");
+        System.out.println("Mahasiswa     : " + nama);
+        System.out.println("Mata Kuliah   : " + mataKuliah);
+        System.out.println("Nilai Tugas   : " + nilaiTugas);
+        System.out.println("Nilai UTS     : " + nilaiUTS);
+        System.out.println("Nilai UAS     : " + nilaiUAS);
+        System.out.println("Nilai Akhir   : " + String.format("%.2f", nilaiAkhir));
+        System.out.println("Grade         : " + gradeHuruf);
+        System.out.println("Keterangan    : " + keterangan);
+
+        // TODO: Tambahkan fitur:
+        // - Validasi input (nilai harus 0-100)
+        // - Konversi nilai ke skala 4.0
+        // - Status kelulusan (lulus jika >= 60)
+
+        scanner.close();
+    }
+    private static double inputNilai (Scanner scanner,String label) {
+        double nilai;
+        while (true) {
+            System.out.println(label);
+
+            if (scanner.hasNextDouble()) {
+                nilai = scanner.nextDouble();
+                scanner.nextLine(); // clear enter
+
+                if (nilai >= 0 && nilai <= 100) {
+                    return nilai;
+                } else {
+                    System.out.println("!!Nilai harus antara 0 sampai 100.Silahkan coba lagi.");
+                }
+
+            }else {
+                System.out.println("!!input tidak valid! Masukkan angka saja.");
+            }
+        }
+    }
+}
+
+
